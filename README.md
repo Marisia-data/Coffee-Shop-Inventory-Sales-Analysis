@@ -10,16 +10,20 @@
 - [Data Analysis](#data-analysis)
 - [References](#references)
 ### Project Overview
-This data analytics project optimizes weekly pastry, coffee bean ordering across 3 NYC coffee shop locations using Python, SQL Server, and Power BI. Uncovers a $46.1K waste; stockout opportunity and delivers a dynamic par-level ordering dashboard to cut losses by ≥15% without hurting customer satisfaction.
+---
+This data analytics project optimizes weekly pastry and coffee bean ordering across 3 New York City coffee shop locations using Python, SQL Server, and Power BI. It uncovers a $46.1K waste and stockout opportunity and delivers a dynamic par-level ordering dashboard to cut losses by ≥15% without hurting customer satisfaction.
 
 <img width="479" height="282" alt="High Waste Days" src="https://github.com/user-attachments/assets/6a74798c-5065-4b09-971a-f7472974a131" />
 <img width="487" height="271" alt="Total Waste Ceiling" src="https://github.com/user-attachments/assets/e07742ee-60ed-47f3-8114-a72a2b25fbb8" />
 <img width="391" height="255" alt="Screenshot 2026-12-07 032220" src="https://github.com/user-attachments/assets/bdc88bac-bed2-4dae-88dc-4439e10cd6d3" />
 
 ### Data Sources 
+---
 Sales Data: The primary dataset used is the coffee-shop-sales-revenue.csv file, containing detailed information about each sale made by the company.
 
 ### Tools
+---
+
 - Jupyter Notebook and Visual Studio Code - Data cleaning
   - [Download Here](https://jupyter.org/try)
   - [Download Here](https://code.visualstudio.com/download)
@@ -28,13 +32,14 @@ Sales Data: The primary dataset used is the coffee-shop-sales-revenue.csv file, 
   - [Download Here](https://app.powerbi.com/home)
 
 ### Data Cleaning
+---
 In the initial preparation phase, we performed the following tasks:
 1. Data loading and inpection.
 2. Checking for data redundancy, including, checking for nulls/missing values, duplication, checking if each column name and variable type adhere to the standard of the language used.
 3. Data cleaning and formatting.
 
 ### Exploratory Data Analysis
-
+---
 EDA involved exploring the data to answer key questions, such as:
 
 1. Which of the 3 store locations has the highest food waste rate (%) and unmet demand (stockouts) for Bakery pastries and Coffee beans?
@@ -63,7 +68,7 @@ EDA involved exploring the data to answer key questions, such as:
 
 
 ### Data Analysis
-
+---
 Includes some interesting code features worked with 
 
 ```sql
@@ -124,7 +129,7 @@ The analysis limitations are summarized as follows:
 - Daily log counts do not capture the exact hour a stockout occurred, making it unclear whether shelves emptied during the peak morning rush or right before closing.
 
 ### References 
-
+---
 1. Alex The Analyst
    - [View Here](https://youtu.be/cnjhHZNJEDk?si=4f2kq1GFrmNZNbls)
 2. Amlan Mohanty
